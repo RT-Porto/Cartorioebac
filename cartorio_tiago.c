@@ -1,20 +1,20 @@
-#include <stdio.h>//bibilioteca de comunica√ß√£o com o usuario
-#include <stdlib.h>//bibilioteca de aloca√ß√£o de espa√ßo de memoria
-#include <locale.h>//bibilioteca de aloca√ß√µes de texto por regi√£po
+#include <stdio.h>//bibilioteca de comunicaÁ„o com o usuario
+#include <stdlib.h>//bibilioteca de alocaÁ„o de espaÁo de memoria
+#include <locale.h>//bibilioteca de alocaÁıes de texto por regi„po
 #include <string.h>//bibilioteca responsavel por cuidar das srtring
 
 
-int registrar()// Fun√ß√£o responsavel por cadastrar os usuarios no sistema
+int registrar()// FunÁ„o responsavel por cadastrar os usuarios no sistema
 {
-  //Inicio da cria√ß√£o de vari√°veis/string
+  //Inicio da criaÁ„o de vari·veis/string
   char arquivo[40];
   char cpf[40];
   char nome[40];
   char sobrenome[40];
   char cargo[40];
-  //Final da cria√ß√£o de vari√°veis/string
+  //Final da criaÁ„o de vari·veis/string
   
-  printf("\n Digite o cpf a ser cadastrado: ");//Coletando informa√ß√£o do usuario
+  printf("\n Digite o cpf a ser cadastrado: ");//Coletando informaÁ„o do usuario
   scanf("%s",cpf);//%s referese a string
   
   strcpy(arquivo, cpf);//responsavel por copiar os valores das strimg
@@ -79,13 +79,13 @@ int consultar()
   
   if(file==NULL)
   {
-  	printf("\n N√£o foi possivel encontrar usu√°rio!\n\n");
+  	printf("\n N„o foi possivel encontrar usu·rio!\n\n");
   	system("pause");
   }
 
   while(fgets(conteudo,200, file)!=NULL)
   {
-  	printf("\n Essas s√£o as informa√ß√µes do usu√°rio: ");
+  	printf("\n Essas s„o as informaÁıes do usu·rio: ");
   	printf("%s", conteudo);
   	printf("\n\n");
   	
@@ -107,14 +107,14 @@ int deletar()
 	
 	if(file==NULL);
 	{		
-	printf("usuario n√£o se encontra no sistema! \n");
+	printf("usuario n„o se encontra no sistema! \n");
 	system("pause");
 	}
 	
 }
    int main()
    {
-   int opcao=0; //Definindo v√°riaveis
+   int opcao=0; //Definindo v·riaveis
    int retorno=1;
    for(retorno=1;retorno=1;)
    {
@@ -123,17 +123,17 @@ int deletar()
     
     setlocale(LC_ALL,"portuguese"); //Definindo Linguagem
     
-     printf("\tCART√ìRIO EBAC\n\n"); //Inicio do Menu
-     printf("\t Ol√° como podemos ajudar?\n\n\t Por favor selecione sua op√ß√£o a baixo.\n\n");
+     printf("\tCART”RIO EBAC\n\n"); //Inicio do Menu
+     printf("\t Ol· como podemos ajudar?\n\n\t Por favor selecione sua opÁ„o a baixo.\n\n");
      printf("\t-1 Registrar Nome.\n\t-2 Consultar Nome.\n\t-3 Deletar Nome.\n\t-4 sair do sistema.\n");
-	 printf("\t op√ß√£o:"); //Final do Menu
+	 printf("\t opÁ„o:"); //Final do Menu
     
      scanf("%d", &opcao); // Armazenando escolha do usuario
 	 
 	 system("cls");
      
      switch(opcao)
-	 { //Inicio da sele√ß√£o
+	 { //Inicio da seleÁ„o
 	     case 1:
 	 	 registrar();
 	     break;
@@ -155,7 +155,7 @@ int deletar()
 	     printf("\t Essa opcao nao esta disponivel.");
 	     system("pause");
 	 	 break;
-     } //Fim da sele√ß√£o
+     } //Fim da seleÁ„o
      }
      }
 
